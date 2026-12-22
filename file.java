@@ -1,8 +1,17 @@
-class File {
+/bin/bash: line 1: qa: command not found
     public static void main(String[] args) {
+<<<<<<< HEAD
         System.out.println("Hello Alastair");
     }o
+=======
+        System.out.println("Hello World");
+    }
+Two
+>>>>>>> dev
 
+Three
+
+Four
 
 }
 // Second change
